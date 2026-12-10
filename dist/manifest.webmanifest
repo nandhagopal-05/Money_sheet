@@ -1,0 +1,19 @@
+{
+  "name": "MoneySheet NTD — Expense & Savings Tracker",
+  "short_name": "MoneySheet",
+  "description": "Excel-style personal expense monitor, monthly income & usage tracker, yearly savings planner, and smart money coach in NTD.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#059669",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
